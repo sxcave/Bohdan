@@ -5,7 +5,7 @@
 
 | № | Завдання | Термін | Стан | Google Таблиця |
 |---|---|---|---|---|
-| 00 | Canva: інтерактивний цифровий продукт (17.11) | — | ⚠️ контент готовий, макет у Canva треба зібрати вручну | — |
+| 00 | Canva: інтерактивний цифровий продукт (17.11) | — | ✅ виконано (QR-код вставити вручну) | [Canva](https://canva.link/0pvec6pa8ko9u2b) |
 | 01 | Функції роботи з текстом (23.11) | 30.11 | ✅ виконано | [відкрити](https://docs.google.com/spreadsheets/d/1ldqd_hn5LADLP8sQF_glQjAQle9CJYEsATuLS9IGrGM/edit) |
 | 02 | Функції з умовами (24-27.11) | 01.12 | ✅ виконано (Варіант 2 + Варіант 1) | [відкрити](https://docs.google.com/spreadsheets/d/1jiNAEC_SC0YIhgRMY0vSjeImkp5t1xQ_jEFn4i9uBU8/edit) |
 | 03 | Менеджер студентського проєкту (01.12) | 07.12 | ✅ виконано (чипи людей і файлів додати вручну) | [відкрити](https://docs.google.com/spreadsheets/d/19z8GYx2gKi3HMZyu4jFqJI71r0hiLCXEo5sPMKDiz0o/edit) |
